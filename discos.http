@@ -1,0 +1,32 @@
+### Criar disco
+POST http://localhost:8080/api/discos
+Content-Type: application/json
+
+{
+  "nome": "Recreio",
+  "genero": "Noise Rock",
+  "ano": 2011,
+  "artista": "Lupe de Lupe",
+  "review": "Obra-prima do rock nacional."
+}
+
+### Listar todos
+GET http://localhost:8080/api/discos
+
+### Buscar por id
+GET http://localhost:8080/api/discos/1
+
+### Excluir
+DELETE http://localhost:8080/api/discos/1
+
+### Atualizar
+PUT http://localhost:8080/api/discos/4
+Content-Type: application/json
+
+{
+  "nome": "Acabou Chorare",
+  "genero": "MPB",
+  "ano": 1972,
+  "artista": "Novos Baianos",
+  "review": "Review atualizada!"
+}
