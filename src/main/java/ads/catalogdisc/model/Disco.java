@@ -1,10 +1,13 @@
 package ads.catalogdisc.model;
 
+import com.fasterxml.jackson.annotation.JsonPropertyOrder;
+
 import jakarta.persistence.*;
 import jakarta.validation.constraints.*;
 
 @Entity
 @Table(name = "discos")
+@JsonPropertyOrder({"id", "nome", "artista", "genero", "ano", "review"})
 public class Disco {
 
     @Id
