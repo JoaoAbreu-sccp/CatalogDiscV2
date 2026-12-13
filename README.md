@@ -1,6 +1,6 @@
 # CatalogDisc
 
-API REST para catalogação de discos musicais. Permite cadastrar, listar, buscar, atualizar e excluir discos, com os dados armazenados em um banco MySQL.
+CRUD para catalogação de discos musicais. Permite cadastrar, listar, buscar, atualizar e excluir discos, com os dados armazenados em um banco MySQL.
 
 Desenvolvida com **Java** e **Spring Boot**, seguindo a arquitetura em camadas (controller, service, repository e model).
 
